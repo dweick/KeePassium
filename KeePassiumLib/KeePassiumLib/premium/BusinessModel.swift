@@ -10,7 +10,9 @@ import Foundation
 
 public enum BusinessModel {
 
-    public static var type: BusinessModel = .freemium
+    /// Personal fork (dweick/KeePassium): default to prepaid so Pro features stay unlocked
+    /// even if `PremiumManager` is touched before `AppDelegate` / AutoFill sets the model.
+    public static var type: BusinessModel = .prepaid
 
     public static var isIntuneEdition = false
 

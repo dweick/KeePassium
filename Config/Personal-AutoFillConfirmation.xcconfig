@@ -1,0 +1,4 @@
+// Applied to KPM Pro AutoFill Confirmation.
+#include "Personal.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = $(PERSONAL_BUNDLE_ID_PREFIX).autofillconfirmation

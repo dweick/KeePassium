@@ -1,0 +1,17 @@
+// Personal build settings for Dana Weick's KeePassium fork.
+// Change these values in one place; targets inherit via baseConfigurationReference.
+
+DEVELOPMENT_TEAM = QTKBTN3687
+
+// Bundle ID prefix for the main app. Extensions append their own suffixes.
+PERSONAL_BUNDLE_ID_PREFIX = com.danaweick.keepassium
+
+APP_GROUP_IDENTIFIER = group.com.danaweick.keepassium
+ICLOUD_CONTAINER_IDENTIFIER = iCloud.com.danaweick.keepassium
+KEYCHAIN_GROUP_SUFFIX = com.danaweick.keepassium.SharedItems
+
+// Must match AppGroup.appURLScheme for prepaid (.prepaid → keepassium.dana).
+APP_URL_SCHEME = keepassium.dana
+
+// Upstream Pro Google OAuth reverse-client scheme (may need your own client for a new bundle ID).
+GOOGLE_OAUTH_SCHEME = com.googleusercontent.apps.563540931668-ig832ojb8oiko83l9no222ah4lqv7031

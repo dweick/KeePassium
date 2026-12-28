@@ -1,0 +1,4 @@
+// Applied to freemium AutoFill Confirmation target.
+#include "Personal.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = $(PERSONAL_BUNDLE_ID_PREFIX).free.autofillconfirmation

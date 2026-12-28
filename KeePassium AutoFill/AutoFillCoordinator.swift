@@ -98,11 +98,8 @@ class AutoFillCoordinator: BaseCoordinator {
         watchdog = Watchdog.shared
         super.init(router: router)
 
-        #if PREPAID_VERSION
+        // Personal fork (dweick/KeePassium): permanently unlock Pro features.
         BusinessModel.type = .prepaid
-        #else
-        BusinessModel.type = .freemium
-        #endif
 
         #if INTUNE
         BusinessModel.isIntuneEdition = true

@@ -204,7 +204,13 @@ public final class PremiumManager {
     private var protectedDataObserver: NSObjectProtocol?
 
     private init() {
-        loadStoredPurchaseHistory(allowSubscriptionExpiration: true)
+        if BusinessModel.type == .prepaid {
+            // Personal / Pro prepaid build: unlock immediately without App Store receipts.
+            purchaseHistory = PurchaseHistory.prepaidProVersion
+            status = .subscribed
+        } else {
+            loadStoredPurchaseHistory(allowSubscriptionExpiration: true)
+        }
 
         protectedDataObserver = NotificationCenter.default.addObserver(
             forName: UIApplication.protectedDataDidBecomeAvailableNotification,
@@ -230,6 +236,17 @@ public final class PremiumManager {
     }
 
     private func updateStatus(allowSubscriptionExpiration: Bool) {
+        if BusinessModel.type == .prepaid {
+            let previousStatus = status
+            purchaseHistory = PurchaseHistory.prepaidProVersion
+            status = .subscribed
+            if status != previousStatus {
+                Diag.info("Premium status has changed [was: \(previousStatus), now: \(status)]")
+                notifyStatusChanged()
+            }
+            return
+        }
+
         if !allowSubscriptionExpiration && status == .subscribed {
             return
         }
@@ -344,6 +361,9 @@ public final class PremiumManager {
     }
 
     public func isAvailable(feature: PremiumFeature) -> Bool {
+        if BusinessModel.type == .prepaid {
+            return true
+        }
         return feature.isAvailable(in: status, fallbackDate: fallbackDate)
     }
 

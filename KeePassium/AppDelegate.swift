@@ -25,11 +25,9 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
         _ application: UIApplication,
         didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
     ) -> Bool {
-        #if PREPAID_VERSION
+        // Personal fork (dweick/KeePassium): permanently unlock Pro features.
+        // KeePassium Pro still compiles with PREPAID_VERSION for upstream parity.
         BusinessModel.type = .prepaid
-        #else
-        BusinessModel.type = .freemium
-        #endif
 
         #if INTUNE
         BusinessModel.isIntuneEdition = true
