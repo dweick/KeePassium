@@ -9,23 +9,25 @@
 import Foundation
 
 public class AppGroup {
+    /// Must match `APP_GROUP_IDENTIFIER` in `Config/Personal.xcconfig` and entitlements.
     public static var id: String = {
         if BusinessModel.isIntuneEdition {
-            return "group.com.keepassium.intune"
+            return "group.com.danaweick.keepassium.intune"
         } else {
-            return "group.com.keepassium"
+            return "group.com.danaweick.keepassium"
         }
     }()
 
+    /// Must match `APP_URL_SCHEME` in `Config/Personal*.xcconfig` / Info.plist.
     public static let appURLScheme: String = {
         if BusinessModel.isIntuneEdition {
-            return "keepassium.org"
+            return "keepassium.dana.org"
         }
         switch BusinessModel.type {
         case .freemium:
-            return "keepassium"
+            return "keepassium.dana.free"
         case .prepaid:
-            return "keepassium.pro"
+            return "keepassium.dana"
         }
     }()
 

@@ -1,0 +1,5 @@
+// Applied to freemium KeePassium target (avoid App Store ID conflicts if built).
+#include "Personal.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = $(PERSONAL_BUNDLE_ID_PREFIX).free
+APP_URL_SCHEME = keepassium.dana.free

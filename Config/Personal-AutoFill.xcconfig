@@ -1,0 +1,4 @@
+// Applied to KeePassium Pro AutoFill.
+#include "Personal.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = $(PERSONAL_BUNDLE_ID_PREFIX).autofill

@@ -76,6 +76,8 @@ KeePassium is [available on the App Store](https://apps.apple.com/us/app/id14351
 
 To build your own binary, download the project and open it in Xcode 10.2 (or above). All the dependencies are already included.
 
+**Personal Pro build (this fork):** see [`PERSONAL_BUILD.md`](PERSONAL_BUILD.md). Open `KeePassium.xcworkspace`, select scheme **KeePassium Pro**, team `QTKBTN3687`, bundle IDs under `com.danaweick.keepassium`.
+
 
 ## Is it free?
 

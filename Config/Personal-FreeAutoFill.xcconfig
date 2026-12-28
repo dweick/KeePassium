@@ -1,0 +1,5 @@
+// Applied to freemium AutoFill target.
+#include "Personal.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = $(PERSONAL_BUNDLE_ID_PREFIX).free.autofill
+APP_URL_SCHEME = keepassium.dana.free

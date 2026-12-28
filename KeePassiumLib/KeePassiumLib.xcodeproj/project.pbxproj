@@ -13,6 +13,7 @@
 
 /* Begin PBXFileReference section */
 		75D0C76A2174AF1F00C64C93 /* KeePassiumLib.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = KeePassiumLib.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8920AC48EB86496DA210DC74 /* Personal-Lib.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Personal-Lib.xcconfig"; path = "../Config/Personal-Lib.xcconfig"; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -57,6 +58,7 @@
 		75D0C7602174AF1F00C64C93 = {
 			isa = PBXGroup;
 			children = (
+				6D01AB0639A248D6A5808D6B /* Config */,
 				753F489C2E28575500F4C290 /* KeePassiumLib */,
 				75D0C76B2174AF1F00C64C93 /* Products */,
 			);
@@ -70,6 +72,14 @@
 				75D0C76A2174AF1F00C64C93 /* KeePassiumLib.framework */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		6D01AB0639A248D6A5808D6B /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				8920AC48EB86496DA210DC74 /* Personal-Lib.xcconfig */,
+			);
+			name = Config;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -253,7 +263,6 @@
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = 84W4PHXS24;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
@@ -324,7 +333,7 @@
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = 84W4PHXS24;
+				DEVELOPMENT_TEAM = QTKBTN3687;
 				ENABLE_MODULE_VERIFIER = YES;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -355,6 +364,7 @@
 		};
 		75D0C77F2174AF2000C64C93 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8920AC48EB86496DA210DC74 /* Personal-Lib.xcconfig */;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_IDENTITY = "";
@@ -371,7 +381,6 @@
 					"@loader_path/Frameworks",
 				);
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu11 gnu++14";
-				PRODUCT_BUNDLE_IDENTIFIER = com.keepassium.ios.KeePassiumLib;
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 5.0;
@@ -381,6 +390,7 @@
 		};
 		75D0C7802174AF2000C64C93 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8920AC48EB86496DA210DC74 /* Personal-Lib.xcconfig */;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_IDENTITY = "";
@@ -397,7 +407,6 @@
 					"@loader_path/Frameworks",
 				);
 				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu11 gnu++14";
-				PRODUCT_BUNDLE_IDENTIFIER = com.keepassium.ios.KeePassiumLib;
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 5.0;
