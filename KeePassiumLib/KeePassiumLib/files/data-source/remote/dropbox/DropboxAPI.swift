@@ -17,7 +17,7 @@ internal enum DropboxAPI {
             case .freemium:
                 return "0der11zzfhricqu"
             case .prepaid:
-                return "xploauielridw9m"
+                return "x4m4jt6ul74xjg2"
             }
         case .appFolder:
             if BusinessModel.isIntuneEdition {
